@@ -13,4 +13,5 @@ def choice_from_range(text, start, end):
     Returns:
         str: случайный символ из указанного диапазона индексов
     """
+    print("Ваш результат")
     return text[random.randint(start, end)]
